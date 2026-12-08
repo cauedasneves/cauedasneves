@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Olá, eu sou Caue das neves
 
-<!--
-**cauedasneves/cauedasneves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+- 🎓 Estudante de Desenvolvimento de Sistemas  
+- 💻 Experiência em projetos acadêmicos e pessoais com Java, Python e SQL  
+- 🌱 Atualmente aprendendo sobre desenvolvimento web com React e Node.js  
+- 🎯 Objetivo: atuar como desenvolvedora júnior em empresas de tecnologia  
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+- Linguagens: Java, Python, JavaScript  
+- Banco de Dados: MySQL, PostgreSQL  
+- Ferramentas: Git, VS Code, Docker  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projetos em destaque
+- [aps-3ds.-](https://github.com/cauedasneves/aps-3ds.-.git) – Lista Dinâmica de Receitas Sample Snack   
+
+## 📫 Contato
+- Email: machado.caue@escola.pr.gov.br
+
+- GitHub: https://github.com/cauedasneves 
+
+---
+✨ Este README foi pensado para **recrutadores**, destacando minhas habilidades técnicas e projetos aplicados.
