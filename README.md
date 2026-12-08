@@ -21,3 +21,7 @@
 
 ---
 ✨ Este README foi pensado para **recrutadores**, destacando minhas habilidades técnicas e projetos aplicados.
+
+
+<img align='center' src="https://github.com/cauedasneves/cauedasneves/blob/35b432f2f3df5bd9bcdd2a26395b19eab418510a/octocat-1796728073285.png" width="215">
+
